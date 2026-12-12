@@ -1,0 +1,19 @@
+<!-- Optional: build with Visual Studio or "dotnet build" instead of build.cmd.
+     Run tools\New-StrongNameKey.ps1 -Path AmsiAsmCapture.snk first. -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>5</LangVersion>
+    <AssemblyName>AmsiAsmCapture</AssemblyName>
+    <RootNamespace>AmsiAsmCapture</RootNamespace>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <SignAssembly>true</SignAssembly>
+    <AssemblyOriginatorKeyFile>AmsiAsmCapture.snk</AssemblyOriginatorKeyFile>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="test\**" />
+  </ItemGroup>
+</Project>
